@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Daily Anchor">
+  <meta name="theme-color" content="#5856d6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1c1e" media="(prefers-color-scheme: dark)">
+  <title>Daily Anchor</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="screen"></div>
+
+    <nav id="tab-bar">
+      <button class="tab-btn active" data-tab="today" aria-label="Today">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+        <span>Today</span>
+      </button>
+      <button class="tab-btn" data-tab="focus" aria-label="Focus">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/>
+        </svg>
+        <span>Focus</span>
+      </button>
+      <button class="tab-btn" data-tab="streaks" aria-label="Streaks">
+        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+          <path d="M12 22c4.97 0 9-3.582 9-8 0-3.63-2.49-6.663-6-8 .186 1.307-.374 2.87-1.5 4-1.336-2.001-1.336-4.667 0-7-2.5 1.5-4 4.5-4 7.5 0-1 0-3.5-2-5C7.5 7 6 9.5 6 11.5 5 10.5 5 9 5.5 8 4 9.5 3 11.66 3 14c0 4.418 4.03 8 9 8z"/>
+        </svg>
+        <span>Streaks</span>
+      </button>
+      <button class="tab-btn" data-tab="settings" aria-label="Settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>
+        </svg>
+        <span>Settings</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Modal overlay for Stuck sheet -->
+  <div id="modal-overlay" class="hidden" role="dialog" aria-modal="true">
+    <div id="modal-content"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
